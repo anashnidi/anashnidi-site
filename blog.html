@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Anas Hnidi | E-commerce & Digital Marketing Insights</title>
+  <meta name="description" content="E-commerce and digital marketing insights from Anas Hnidi — 15+ years operating across Saudi Arabia and the GCC." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+
+  <style>
+    body { font-family: 'DM Sans', sans-serif; background: #0d0d0d; color: #f5f0e8; overflow-x: hidden; }
+    body::before {
+      content: ''; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      opacity: 0.4;
+    }
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: #0d0d0d; }
+    ::-webkit-scrollbar-thumb { background: #c8922a; border-radius: 2px; }
+    .section-label { font-family: 'DM Mono', monospace; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: #c8922a; }
+    .nav-link { font-family: 'DM Mono', monospace; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(245,240,232,0.5); transition: color 0.2s ease; }
+    .nav-link:hover { color: #c8922a; }
+    .gold-rule { height: 2px; background: linear-gradient(90deg, #c8922a, #e8b84b, transparent); }
+    .tag { font-family: 'DM Mono', monospace; font-size: 0.68rem; padding: 3px 8px; border-radius: 2px; background: rgba(200,146,42,0.1); color: #c8922a; border: 1px solid rgba(200,146,42,0.25); }
+    .post-card { background: #0f1118; border: 1px solid rgba(200,146,42,0.15); transition: transform 0.25s ease, border-color 0.25s ease; }
+    .post-card:hover { transform: translateY(-4px); border-color: rgba(200,146,42,0.5); }
+    @keyframes fadeUp { from { opacity:0; transform: translateY(24px); } to { opacity:1; transform: translateY(0); } }
+    .anim { animation: fadeUp 0.6s ease both; }
+    .d1 { animation-delay: .1s; } .d2 { animation-delay: .2s; } .d3 { animation-delay: .3s; } .d4 { animation-delay: .4s; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-4"
+       style="background: rgba(13,13,13,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(200,146,42,0.1);">
+    <a href="index.html" class="font-display text-sm font-bold tracking-wider" style="color:#c8922a; text-decoration:none;">AH</a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="index.html#about"      class="nav-link">About</a>
+      <a href="index.html#metrics"    class="nav-link">Impact</a>
+      <a href="index.html#experience" class="nav-link">Experience</a>
+      <a href="blog.html"             class="nav-link" style="color:#c8922a;">Blog</a>
+      <a href="index.html#contact"    class="nav-link">Contact</a>
+    </div>
+    <a href="Anas-Hnidi.pdf" download
+       style="background:linear-gradient(135deg,#c8922a,#e8b84b);color:#0d0d0d;font-weight:600;font-size:0.75rem;padding:10px 22px;border-radius:2px;text-decoration:none;">
+      Download CV
+    </a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="relative z-10 pt-32 pb-16 px-6 lg:px-12 max-w-6xl mx-auto">
+    <p class="section-label anim d1 mb-3">Insights & Perspectives</p>
+    <div class="gold-rule w-12 mb-8 anim d1"></div>
+    <h1 class="font-display anim d2 mb-4" style="font-size: clamp(2.5rem,5vw,4rem); font-weight:900; line-height:1.1;">
+      E-commerce &amp;<br/><span style="color:#c8922a;">Digital Marketing</span><br/>Insights
+    </h1>
+    <p class="anim d3 text-base" style="color:rgba(245,240,232,0.55); max-width:500px; line-height:1.8;">
+      Practical thinking on performance marketing, retention, omnichannel strategy, and building digital commerce in the GCC — from 15+ years in the field.
+    </p>
+  </header>
+
+  <!-- POSTS GRID -->
+  <main class="relative z-10 max-w-6xl mx-auto px-6 lg:px-12 pb-24">
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="posts-grid">
+
+      <!-- Post 1 -->
+      <article class="post-card rounded-sm p-7 flex flex-col anim d2">
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="tag">Performance Marketing</span>
+          <span class="tag">ROAS</span>
+        </div>
+        <h2 class="font-display text-xl font-bold mb-3 leading-snug" style="color:#f5f0e8;">
+          Why ROAS Is a Vanity Metric — and What to Track Instead
+        </h2>
+        <p class="text-sm mb-6 flex-1" style="color:rgba(245,240,232,0.55); line-height:1.7;">
+          Most e-commerce teams celebrate ROAS without asking the harder question: are we acquiring customers who actually come back? Here is how to reframe the conversation.
+        </p>
+        <div class="flex items-center justify-between mt-auto pt-4" style="border-top: 1px solid rgba(200,146,42,0.15);">
+          <span class="font-mono text-xs" style="color:rgba(200,146,42,0.6);">Mar 1, 2025</span>
+          <a href="post.html?slug=roas-vanity-metric" class="font-mono text-xs" style="color:#c8922a; text-decoration:none;">Read →</a>
+        </div>
+      </article>
+
+      <!-- Post 2 -->
+      <article class="post-card rounded-sm p-7 flex flex-col anim d3">
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="tag">Saudi Arabia</span>
+          <span class="tag">GCC Market</span>
+        </div>
+        <h2 class="font-display text-xl font-bold mb-3 leading-snug" style="color:#f5f0e8;">
+          The Saudi E-commerce Playbook: What Works Here That Does Not Work Elsewhere
+        </h2>
+        <p class="text-sm mb-6 flex-1" style="color:rgba(245,240,232,0.55); line-height:1.7;">
+          15 years operating in the Saudi market taught me that global e-commerce frameworks need significant local adaptation. Here are the five most important differences.
+        </p>
+        <div class="flex items-center justify-between mt-auto pt-4" style="border-top: 1px solid rgba(200,146,42,0.15);">
+          <span class="font-mono text-xs" style="color:rgba(200,146,42,0.6);">Mar 15, 2025</span>
+          <a href="post.html?slug=saudi-ecommerce-playbook" class="font-mono text-xs" style="color:#c8922a; text-decoration:none;">Read →</a>
+        </div>
+      </article>
+
+      <!-- Post 3 -->
+      <article class="post-card rounded-sm p-7 flex flex-col anim d4">
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="tag">CRM</span>
+          <span class="tag">Retention</span>
+        </div>
+        <h2 class="font-display text-xl font-bold mb-3 leading-snug" style="color:#f5f0e8;">
+          Lifecycle Marketing Is Not Email Marketing: How to Build a System That Actually Retains Customers
+        </h2>
+        <p class="text-sm mb-6 flex-1" style="color:rgba(245,240,232,0.55); line-height:1.7;">
+          Most brands treat lifecycle marketing as promotional emails. The ones that win treat it as a relationship architecture. Here is how to build one.
+        </p>
+        <div class="flex items-center justify-between mt-auto pt-4" style="border-top: 1px solid rgba(200,146,42,0.15);">
+          <span class="font-mono text-xs" style="color:rgba(200,146,42,0.6);">Mar 22, 2025</span>
+          <a href="post.html?slug=lifecycle-marketing-system" class="font-mono text-xs" style="color:#c8922a; text-decoration:none;">Read →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- CTA -->
+    <div class="mt-20 text-center">
+      <p class="section-label mb-4">Want these insights in your inbox?</p>
+      <p class="text-sm mb-6" style="color:rgba(245,240,232,0.45);">Connect on LinkedIn for weekly thinking on e-commerce and digital growth in the GCC.</p>
+      <a href="https://linkedin.com/in/anashnidi" target="_blank"
+         style="background:linear-gradient(135deg,#c8922a,#e8b84b);color:#0d0d0d;font-weight:600;font-size:0.8rem;padding:12px 28px;border-radius:2px;text-decoration:none;display:inline-block;">
+        Follow on LinkedIn →
+      </a>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="relative z-10 py-8 text-center" style="border-top: 1px solid rgba(200,146,42,0.1);">
+    <p class="font-mono text-xs" style="color:rgba(245,240,232,0.25);">© 2025 Anas Hnidi — E-commerce &amp; Digital Growth Director</p>
+  </footer>
+
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => { document.location.href = "/admin/"; });
+        }
+      });
+    }
+  </script>
+</body>
+</html>
